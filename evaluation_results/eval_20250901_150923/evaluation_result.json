@@ -1,0 +1,22 @@
+{
+  "error": "No DOCX file generated",
+  "successful_evaluations": [],
+  "failed_evaluations": [
+    {
+      "roll_number": "student1",
+      "error": "Failed to retrieve student section from database: HTTPConnectionPool(host='13.228.252.136', port=83): Max retries exceeded with url: /api/get-section-of-roll-number/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002CE22F73490>, 'Connection to 13.228.252.136 timed out. (connect timeout=10)'))"
+    }
+  ],
+  "invalid_roll_numbers": [],
+  "evaluation_summary": {
+    "does_not_exist_files": [],
+    "already_evaluated_files": [],
+    "evaluated_now_files": [],
+    "failed_evaluations": [
+      {
+        "roll_number": "student1",
+        "error": "Failed to retrieve student section from database: HTTPConnectionPool(host='13.228.252.136', port=83): Max retries exceeded with url: /api/get-section-of-roll-number/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002CE22F73490>, 'Connection to 13.228.252.136 timed out. (connect timeout=10)'))"
+      }
+    ]
+  }
+}

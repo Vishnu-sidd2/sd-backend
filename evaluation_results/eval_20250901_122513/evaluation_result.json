@@ -1,0 +1,12 @@
+{
+  "message": "Batch evaluation process completed.",
+  "successful_evaluations": [],
+  "failed_evaluations": [],
+  "invalid_roll_numbers": [],
+  "evaluation_summary": {
+    "does_not_exist_files": [],
+    "already_evaluated_files": [],
+    "evaluated_now_files": [],
+    "failed_evaluations": []
+  }
+}

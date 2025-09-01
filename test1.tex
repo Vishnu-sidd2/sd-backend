@@ -1,0 +1,16 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\begin{document}
+\begin{tikzpicture}[scale=1]
+\draw[->] (-2,0) -- (2,0) node[right] {$x$};
+\draw[->] (0,-2) -- (0,2) node[above] {$y$};
+\draw (0,0) circle (1.5);
+\draw (0,0) -- (1.2,0.9) coordinate (A);
+\draw (A) -- (1.2,0) node[midway,below] {4/5};
+\draw (A) -- (0,0.9) node[midway,left] {3/5};
+\draw (0,0) -- (A) node[midway,above,sloped] {$\theta$};
+\draw (1.2,0.9) node[above right] {$(\frac{-4}{5}, \frac{3}{5})$};
+
+\end{tikzpicture}
+\end{document}
